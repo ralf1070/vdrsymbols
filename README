@@ -39,6 +39,11 @@ This will create a new directory "vdrsymbols".
 Then .ttf files have to be copied to a folder where FontConfig can access them,
 for example /usr/share/fonts/truetype.
 
+After installing or replacing them, rebuild the cache of FontConfig with
+"fc-cache -f". Without -f, FontConfig may keep the characters of the old files
+(for instance if the folder holds links to the files), and programs that ask
+FontConfig which symbols a font has (like the dupes plugin) don't see new ones.
+
 
 Included Symbols
 ----------------
@@ -75,6 +80,7 @@ access them using unicode, the second column is for non-unicode.
 0xE01A 0x9A Bomb (Music plugin)
 0xE01B 0x9B Notes (Music plugin)
 0xE01C 0x9C HDD archive (ExtRecMenu plugin)
+0xE01D      Text missing (dupes plugin, see insert_text_missing.py)
 
 
 Credits

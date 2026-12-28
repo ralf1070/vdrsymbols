@@ -1,6 +1,9 @@
 'EnigmaNG' Fonts - Revision History
 -----------------------------------
 
+2026-12-28:
+- Added symbol "text missing" at 0xE01D (dupes plugin).
+
 2010-06-12:
 - Use DejaVu (http://dejavu.sourceforge.net/) v2.31 as base font.
 - Included symbol for HDD archive for ExtRecMenu plugin (Submitted by Carsten Siebholz).
